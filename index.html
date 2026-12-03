@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#5b3b26">
 <title>Amei Café</title>
 <meta name="description" content="Amei Café: café especial 100% arábica das montanhas de Minas Gerais. Búzios, Cabo Frio e Arraial do Cabo.">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -61,7 +61,7 @@ a{color:inherit}
 @media(max-width:520px){.nav .wa span{display:none}.nav .wa{padding:8px 12px}.nav .brand img{height:24px}.nav .brand b{font-size:22px}}
 </style>
 <header class="nav" id="nav">
-  <a class="brand" href="#inicio" aria-label="Amei Café"><img src="img/planta-crema.png" alt="" width="45" height="30"><b>AMEI</b></a>
+  <a class="brand" href="#inicio" aria-label="Amei Café"><img src="planta-crema.png" alt="" width="45" height="30"><b>AMEI</b></a>
   <ul>
     <li><a href="#cafe" data-i="n1">O café</a></li>
     <li><a href="#produtos" data-i="n2">Produtos</a></li>
@@ -90,7 +90,7 @@ a{color:inherit}
 @media(max-width:600px){.hero>img{object-position:78% 50%}.hero::after{background:linear-gradient(0deg,#1a0f08f2 0%,#1a0f08bb 55%,#1a0f0833 100%)}}
 </style>
 <section class="hero" id="inicio">
-  <img src="img/hero.webp" alt="Pacote dourado de Amei Café e uma xícara de café em um terraço com vista para o mar de Búzios" fetchpriority="high">
+  <img src="hero.webp" alt="Pacote dourado de Amei Café e uma xícara de café em um terraço com vista para o mar de Búzios" fetchpriority="high">
   <div class="in">
     <p class="kick" data-i="h0">Café 100% arábica especial</p>
     <h1 data-i="h1" data-html>Mais que um café, <em>um momento só seu.</em></h1>
@@ -130,7 +130,7 @@ a{color:inherit}
 </style>
 <section class="band cafe" id="cafe">
   <div class="wrap">
-    <figure><img src="img/molido.webp" alt="Café moído em uma colher de metal sobre o pacote dourado de Amei Café" loading="lazy"></figure>
+    <figure><img src="molido.webp" alt="Café moído em uma colher de metal sobre o pacote dourado de Amei Café" loading="lazy"></figure>
     <div>
       <p class="kick" data-i="c0">Suave e equilibrado</p>
       <h2 data-i="c1">Um café especial, com alma de montanha e o sabor do Brasil</h2>
@@ -194,8 +194,8 @@ a{color:inherit}
 <section class="band part" id="parceiros">
   <div class="wrap">
     <div class="pics">
-      <img src="img/pousada.webp" alt="Quarto de pousada com café drip Amei Café na bandeja" loading="lazy">
-      <img src="img/barista.webp" alt="Barista preparando café coado com o pacote Amei Café no balcão" loading="lazy">
+      <img src="pousada.webp" alt="Quarto de pousada com café drip Amei Café na bandeja" loading="lazy">
+      <img src="barista.webp" alt="Barista preparando café coado com o pacote Amei Café no balcão" loading="lazy">
     </div>
     <div>
       <p class="kick" data-i="r0">Para pousadas e cafeterias</p>
@@ -236,7 +236,7 @@ a{color:inherit}
       </div>
       <blockquote data-i="g6">“Na AMEI Café não queremos apenas vender café. Queremos conhecer aquilo que produzimos.”</blockquote>
     </div>
-    <div class="phone"><video src="img/arllys.mp4" poster="img/arllys.jpg" controls playsinline preload="none" aria-label="Curso de Classificação de Café"></video></div>
+    <div class="phone"><video src="arllys.mp4" poster="arllys.jpg" controls playsinline preload="none" aria-label="Curso de Classificação de Café"></video></div>
   </div>
 </section>
 
@@ -250,7 +250,7 @@ a{color:inherit}
 </style>
 <section class="band cta" id="contato">
   <div class="wrap">
-    <img src="img/planta-crema.png" alt="" loading="lazy" width="120" height="80">
+    <img src="planta-crema.png" alt="" loading="lazy" width="120" height="80">
     <h2 data-i="k1">Sabor que acolhe. Momento que fica.</h2>
     <p data-i="k2">Peça o seu Amei Café ou fale com a gente sobre fornecimento para a sua pousada ou cafeteria.</p>
     <div class="row">
@@ -285,7 +285,7 @@ footer{background:var(--roast);color:#cdb898;font-size:15px}
 <footer>
   <div class="ft">
     <div>
-      <a class="logo" href="#inicio"><img src="img/planta-crema.png" alt="" width="51" height="34"><b>AMEI</b></a>
+      <a class="logo" href="#inicio"><img src="planta-crema.png" alt="" width="51" height="34"><b>AMEI</b></a>
       <p data-i="f1">Café 100% arábica especial das montanhas de Minas Gerais. Cada xícara conta uma história.</p>
     </div>
     <div><h4 data-i="f2">Navegação</h4><ul>
@@ -323,8 +323,8 @@ const wa=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
 const items=[['1 kg','1k'],['500 g','500'],['250 g','250']];
 function grid(){
   const t=T[lang];
-  const cards=items.map(([n,k])=>`<article class="card"><img src="img/${pack}${k}.webp" alt="Amei Café ${n}" loading="lazy"><div class="b"><h3>${n}</h3><p class="d">${t.d1}</p><a href="${wa(t.mp+n+' ('+(pack==='bag'?(lang==='pt'?'pacote':'paquete'):'lata')+')')}" target="_blank" rel="noopener"><span class="lg">${t.ask} →</span><span class="sh">WhatsApp →</span></a></div></article>`);
-  cards.push(`<article class="card"><img src="img/drip.webp" alt="Amei Café drip coffee" loading="lazy"><div class="b"><h3>Drip coffee</h3><p class="d">${t.dd}</p><a href="${wa(t.mp+'Drip coffee')}" target="_blank" rel="noopener"><span class="lg">${t.ask} →</span><span class="sh">WhatsApp →</span></a></div></article>`);
+  const cards=items.map(([n,k])=>`<article class="card"><img src="${pack}${k}.webp" alt="Amei Café ${n}" loading="lazy"><div class="b"><h3>${n}</h3><p class="d">${t.d1}</p><a href="${wa(t.mp+n+' ('+(pack==='bag'?(lang==='pt'?'pacote':'paquete'):'lata')+')')}" target="_blank" rel="noopener"><span class="lg">${t.ask} →</span><span class="sh">WhatsApp →</span></a></div></article>`);
+  cards.push(`<article class="card"><img src="drip.webp" alt="Amei Café drip coffee" loading="lazy"><div class="b"><h3>Drip coffee</h3><p class="d">${t.dd}</p><a href="${wa(t.mp+'Drip coffee')}" target="_blank" rel="noopener"><span class="lg">${t.ask} →</span><span class="sh">WhatsApp →</span></a></div></article>`);
   document.getElementById('grid').innerHTML=cards.join('');
 }
 function setLang(l){
